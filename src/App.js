@@ -37,7 +37,7 @@ function Home() {
       
       {/* Social & Academic Profile Links with Icons */}
       <div className="social-links">
-        <a href="url?id=9" target="_blank" rel="noreferrer">
+        <a href="https://www.linkedin.com/in/abera-abdeta-kitaba-440466141/" target="_blank" rel="noreferrer">
           <FaLinkedin className="icon" /> LinkedIn
         </a>
         <span>|</span>
@@ -341,7 +341,7 @@ function Contact() {
           <a href="https://www.linkedin.com/in/abera-abdeta-kitaba-440466141/" target="_blank" rel="noreferrer">
             <FaLinkedin /> LinkedIn
           </a>
-          <a href="url?id=7" target="_blank" rel="noreferrer">
+          <a href="https://orcid.org/0000-0003-2252-6049" target="_blank" rel="noreferrer">
             <FaOrcid /> ORCID
           </a>
           <a href="https://www.researchgate.net/profile/Abera-Abdeta-Kitaba" target="_blank" rel="noreferrer">
@@ -405,7 +405,7 @@ function App() {
 
               {/* Academic & Social Icons */}
               <div className="footer-socials">
-                <a href="https://scholar.google.com" target="_blank" rel="noreferrer" className="glow-icon green">
+                <a href="https://scholar.google.com/citations?hl=en&user=-z2eoxYAAAAJ" target="_blank" rel="noreferrer" className="glow-icon green">
                   <FaGraduationCap />
                 </a>
                 <a href="https://www.researchgate.net/profile/Abera-Abdeta-Kitaba" target="_blank" rel="noreferrer" className="glow-icon yellow">
@@ -414,7 +414,7 @@ function App() {
                 <a href="https://orcid.org/0000-0003-2252-6049" target="_blank" rel="noreferrer" className="glow-icon red">
                   <FaOrcid />
                 </a>
-                <a href="url?id=8" className="glow-icon white">
+                <a href="mailto:abera-abdeta.kitaba@connect.polyu.hk" className="glow-icon white">
                   <FaEnvelope />
                 </a>
                 <a href="https://www.linkedin.com/in/abera-abdeta-kitaba-440466141/" target="_blank" rel="noreferrer" className="glow-icon teal">
