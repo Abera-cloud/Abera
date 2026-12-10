@@ -19,7 +19,7 @@ import {
 import { SiResearchgate } from "react-icons/si";
 
 // Import your profile picture from the assets folder
-import profile from "./assets/Abera.jpeg";
+import profile from "./assets/Abera3.jpeg";
 
 /**
  * HOME COMPONENT
