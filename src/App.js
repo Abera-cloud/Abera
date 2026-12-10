@@ -110,6 +110,19 @@ function About() {
       <h3>Education & Background</h3>
       <div className="education-container">
         <div className="education-item">
+          <h4>Doctor of Philosophy (Ph.D.) in Health Technology and Informatics</h4>
+          <p className="edu-meta">The Hong Kong Polytechnic University (PolyU), Hong Kong | Sep 2023 – Dec 2026</p>
+          <ul>
+            <li>
+              <strong>Fellowships:</strong> Hong Kong PhD Fellowship Scheme (HKPFS) &amp; PolyU Presidential PhD Fellowship Scheme (PPPFS) Awardee.
+            </li>
+            <li>
+              <strong>Dissertation Focus:</strong> Multi-omics characterization and host–pathogen regulatory networks of outer membrane vesicles derived from carbapenem-resistant <em>Acinetobacter baumannii</em>.
+            </li>
+          </ul>
+        </div>
+
+        <div className="education-item">
           <h4>Master of Science (M.Sc.) in Clinical Laboratory Science (Diagnostic & Public Health Microbiology)</h4>
           <p className="edu-meta">Addis Ababa University, Ethiopia | 2018 – 2020</p>
           <ul>
