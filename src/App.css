@@ -10,7 +10,7 @@ body {
     Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
   color: #f8fafc;
   
-  /* OPTION 1: Modern Deep Mesh Gradient Background */
+  /* Modern Deep Mesh Gradient Background */
   background: radial-gradient(circle at 50% 10%, #1e293b 0%, #0d1527 60%, #070a14 100%);
   background-attachment: fixed;
   line-height: 1.6;
@@ -54,6 +54,9 @@ body {
   text-decoration: none;
   font-weight: 500;
   transition: color 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
 }
 
 .nav-links a:hover {
@@ -146,6 +149,13 @@ body {
 
 .social-links span {
   color: #475569;
+}
+
+.social-links-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  margin-top: 0.8rem;
 }
 
 /* CTA Buttons */
@@ -379,13 +389,19 @@ body {
 
 .newsletter-input {
   background: #ffffff;
-  border: none;
+  border: 1px solid transparent;
   border-radius: 8px;
   padding: 0.6rem 1rem;
   font-size: 0.95rem;
   color: #000000;
   outline: none;
   width: 200px;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.newsletter-input:focus {
+  border-color: #00f2c3;
+  box-shadow: 0 0 8px rgba(0, 242, 195, 0.5);
 }
 
 .newsletter-btn {
@@ -524,6 +540,12 @@ body {
     flex-direction: column;
     gap: 1rem;
     text-align: center;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.8rem 1.2rem;
   }
 
   .cta-buttons {

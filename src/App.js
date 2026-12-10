@@ -31,7 +31,7 @@ function Home() {
       <img src={profile} alt="Abera Abdeta Kitaba" className="profile-img" />
       
       {/* Main Heading & Subtitle */}
-      <h1>Abera Abdeta Kitaba, Ph.D. Candidate</h1>
+      <h1>Abera Abdeta Kitaba, Ph.D.</h1>
       <h2>Biomedical & Microbiology Researcher</h2>
       <p className="lead">Welcome to my personal academic website.</p>
       
@@ -39,6 +39,10 @@ function Home() {
       <div className="social-links">
         <a href="https://www.linkedin.com/in/abera-abdeta-kitaba-440466141/" target="_blank" rel="noreferrer">
           <FaLinkedin className="icon" /> LinkedIn
+        </a>
+        <span>|</span>
+        <a href="https://scholar.google.com/citations?hl=en&user=-z2eoxYAAAAJ" target="_blank" rel="noreferrer">
+          <FaGraduationCap className="icon" /> Google Scholar
         </a>
         <span>|</span>
         <a href="https://orcid.org/0000-0003-2252-6049" target="_blank" rel="noreferrer">
@@ -72,7 +76,7 @@ function Home() {
             <strong>The Hong Kong PhD Fellowship Scheme (HKPFS)</strong>, 2023–2026
           </li>
           <li>
-            <strong>PolyU Presidential PhD Fellowship Scheme (PPPFS)</strong>, 2023–2026
+            <strong>PolyU Presidential PhD Fellowship Scheme (PPPFS) cash award, HK$80,000</strong>
           </li>
           <li>
             <strong>Ethiopian Medical Laboratory Association (EMLA) Award</strong>, 2016
@@ -94,13 +98,13 @@ function About() {
     <section className="section">
       <h2>About Me</h2>
       <p>
-        Motivated biomedical researcher with a Ph.D. thesis completed and submitted 
-        in the Department of Health Technology and Informatics at The Hong Kong Polytechnic 
-        University. Proven track record of high-impact journal publications and hands-on 
-        expertise in bacterial culture, mammalian cell culture, and molecular biology 
-        techniques such as PCR, ELISA, DNA and RNA sequencing, as well as bioinformatics 
-        analysis. Seeking a postdoctoral research position in biomedical sciences, 
-        including antimicrobial resistance and host-pathogen interactions.
+        Motivated biomedical researcher holding a Ph.D. from the Department of Health 
+        Technology and Informatics at The Hong Kong Polytechnic University. Proven track 
+        record of high-impact journal publications and hands-on expertise in bacterial 
+        culture, mammalian cell culture, and molecular biology techniques such as PCR, 
+        ELISA, DNA and RNA sequencing, as well as bioinformatics analysis. Seeking a 
+        postdoctoral research position in biomedical sciences, including antimicrobial 
+        resistance and host-pathogen interactions.
       </p>
 
       <h3>Education & Background</h3>
@@ -150,7 +154,7 @@ function About() {
           <strong>The Hong Kong PhD Fellowship Scheme (HKPFS)</strong>, 2023–2026
         </li>
         <li>
-          <strong>PolyU Presidential PhD Fellowship Scheme (PPPFS)</strong>, 2023–2026
+          <strong>PolyU Presidential PhD Fellowship Scheme (PPPFS) cash award, HK$80,000</strong>
         </li>
         <li>
           <strong>Ethiopian Medical Laboratory Association (EMLA) Award</strong>, 2016
@@ -225,10 +229,20 @@ function Publications() {
       <h3>Published Articles</h3>
       <ol className="publication-list">
         <li>
+          Outer membrane vesicles of carbapenem-resistant <em>Acinetobacter baumannii</em>: multi-omics characterization and their effect on the recipient phenotype and molecular responses. <em>BMC Microbiology</em> (2026).{" "}
+          <a href="https://doi.org/10.1186/s12866-026-05994-6" target="_blank" rel="noreferrer" className="doi-link">[BMC Microbiology]</a>
+        </li>
+        <li>
           Genomic characterization of carbapenem-resistant <em>Acinetobacter baumannii</em> isolates from the National Clinical Bacteriology Reference Laboratory, Ethiopia.
         </li>
         <li>
           Trends and patterns of antimicrobial resistance among <em>Staphylococcus aureus</em> isolated from various clinical specimens: a national laboratory-based AMR surveillance, 2020–2024.
+        </li>
+        <li>
+          Comparison of SARS-CoV-2 RNA detection in different types of clinical specimens among suspected COVID-19 patients in Addis Ababa, Ethiopia.
+        </li>
+        <li>
+          Seasonality and Trend Analysis of Pulmonary Tuberculosis at St. Paul Hospital Millennium Medical College, Addis Ababa, Ethiopia.
         </li>
         <li>
           Antimicrobial resistance trends in clinical <em>Escherichia coli</em> and <em>Klebsiella pneumoniae</em> in Ethiopia.{" "}
@@ -294,6 +308,13 @@ function Publications() {
         </li>
       </ol>
 
+      <h3>Manuscripts Under Peer Review</h3>
+      <ol className="publication-list">
+        <li>
+          Transcriptomic analysis reveals long non-coding RNAs and alternative splicing regulatory networks in THP-1 macrophages exposed to outer membrane vesicles shed by carbapenem-resistant <em>Acinetobacter baumannii</em>. (<strong>Manuscript submitted to <em>Virulence</em>, under peer review</strong>).
+        </li>
+      </ol>
+
       <h3>Conference Presentations</h3>
       <ol className="publication-list">
         <li>
@@ -341,6 +362,9 @@ function Contact() {
           <a href="https://www.linkedin.com/in/abera-abdeta-kitaba-440466141/" target="_blank" rel="noreferrer">
             <FaLinkedin /> LinkedIn
           </a>
+          <a href="https://scholar.google.com/citations?hl=en&user=-z2eoxYAAAAJ" target="_blank" rel="noreferrer">
+            <FaGraduationCap /> Google Scholar
+          </a>
           <a href="https://orcid.org/0000-0003-2252-6049" target="_blank" rel="noreferrer">
             <FaOrcid /> ORCID
           </a>
@@ -361,7 +385,7 @@ function Contact() {
  */
 function App() {
   return (
-    <Router>
+    <Router basename="/Abera">
       <div className="app-container">
         {/* Navigation Bar Header with Icons */}
         <nav className="navbar">
@@ -448,7 +472,7 @@ function App() {
           {/* Copyright Line */}
           <div className="copyright-container">
             <h3 className="copyright-name">
-              Abera <span className="highlight-text">A. Kitaba, Ph.D. Candidate</span>
+              Abera <span className="highlight-text">A. Kitaba, Ph.D.</span>
             </h3>
             <p>Copyright 2026 &copy; by Abera Abdeta Kitaba. All Rights Reserved.</p>
           </div>
